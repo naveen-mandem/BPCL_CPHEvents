@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "bpcl-cph-events",
+    "libraryId": "d95ebd59-e050-40f1-b86f-c86067a1db8c",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "bpcl-cph-events",
+    "solutionShortDescription": "bpcl-cph-events description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
